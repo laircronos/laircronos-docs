@@ -5,7 +5,7 @@
 
 ***
 
-## [Technology](./#technology)
+## [Technology](technology/)
 
 * [Technical Foundation](technology/technical-foundation.md)
 * [AI Agent Commands](technology/ai-agent-commands.md)
@@ -35,7 +35,7 @@
 
 ***
 
-## [Community & Resources](./#community-and-resources)
+## [Community & Resources](community-and-resources/)
 
 * [Official Links](community-and-resources/official-links.md)
 * [The Team](community-and-resources/the-team.md)
